@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .opt-btn { background: #334155; margin-bottom: 10px; text-align: left; }
+    .opt-btn:hover { background: #0284c7; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Tech Quiz App</h1>
+    <div id="quizContainer">
+      <p id="question" style="font-size:1.1rem;margin-bottom:16px;"></p>
+      <div id="options"></div>
+    </div>
+    <div id="scoreBox" class="result-box" style="display:none;"></div>
+  </div>
+  <script>
+    const questions = [
+      { q: "Which language runs natively in a web browser?", opts: ["Python", "JavaScript", "C++", "Java"], ans: 1 },
+      { q: "What does CSS stand for?", opts: ["Computer Style Sheets", "Cascading Style Sheets", "Creative Style System", "Colorful Style Syntax"], ans: 1 },
+      { q: "Which Git command uploads local commits to GitHub?", opts: ["git pull", "git clone", "git push", "git init"], ans: 2 },
+      { q: "Which HTML tag is used for JavaScript?", opts: ["<js>", "<scripting>", "<script>", "<javascript>"], ans: 2 }
+    ];
+    let idx = 0, score = 0;
+    function loadQ() {
+      if (idx >= questions.length) {
+        document.getElementById("quizContainer").style.display = "none";
+        const sb = document.getElementById("scoreBox");
+        sb.style.display = "flex";
+        sb.innerHTML = `Quiz Complete!<br>Score: <b>${score} / ${questions.length}</b><button style="margin-top:12px;" onclick="restart()">Restart Quiz</button>`;
+        return;
+      }
+      const item = questions[idx];
+      document.getElementById("question").textContent = `${idx + 1}. ${item.q}`;
+      const optDiv = document.getElementById("options");
+      optDiv.innerHTML = "";
+      item.opts.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.textContent = opt;
+        btn.onclick = () => { if (i === item.ans) score++; idx++; loadQ(); };
+        optDiv.appendChild(btn);
+      });
+    }
+    function restart() {
+      idx = 0; score = 0;
+      document.getElementById("quizContainer").style.display = "block";
+      document.getElementById("scoreBox").style.display = "none";
+      loadQ();
+    }
+    loadQ();
+  </script>
+</body>
+</html>
