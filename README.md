@@ -4,7 +4,7 @@ An interactive multiple-choice quiz application built using **HTML, CSS, and Jav
 
 ## 🚀 Live Demo
 
-[Play Quiz Application](https://praneethkumar09.github.io/Quiz-Application/)
+👉 **[Click Here to Play Quiz Application](https://praneethkumar09.github.io/Quiz-Application/)**
 
 ## ✨ Features
 
@@ -14,7 +14,7 @@ An interactive multiple-choice quiz application built using **HTML, CSS, and Jav
 - Instant feedback for correct and incorrect answers.
 - Displays the correct answer after each attempt.
 - Automatic score calculation.
-- Final score and percentage display.
+- Final score and percentage calculation.
 - Restart quiz functionality with a new set of questions.
 - Responsive user interface.
 
