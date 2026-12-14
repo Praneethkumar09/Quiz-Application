@@ -1,6 +1,6 @@
 # 📝 Quiz Application
 
-An interactive multiple-choice quiz application built using HTML, CSS, and JavaScript. Test your knowledge with questions covering basic programming and computer science concepts.
+An interactive multiple-choice quiz application built using **HTML, CSS, and JavaScript**. Test your knowledge with programming and computer science questions.
 
 ## 🚀 Live Demo
 
@@ -8,13 +8,14 @@ An interactive multiple-choice quiz application built using HTML, CSS, and JavaS
 
 ## ✨ Features
 
-- Multiple-choice questions.
-- Four answer options per question.
-- Instant correct and incorrect answer feedback.
+- 50 questions available in the question bank.
+- 20 random questions in each quiz attempt.
+- Four multiple-choice options per question.
+- Instant feedback for correct and incorrect answers.
+- Displays the correct answer after each attempt.
 - Automatic score calculation.
-- Displays correct answers after each attempt.
-- Final score and percentage calculation.
-- Restart quiz functionality.
+- Final score and percentage display.
+- Restart quiz functionality with a new set of questions.
 - Responsive user interface.
 
 ## 🛠️ Technologies Used
@@ -37,13 +38,14 @@ Quiz-Application/
 
 ## 🎮 How to Play
 
-1. Open the quiz application.
+1. Open the [Quiz Application](https://praneethkumar09.github.io/Quiz-Application/).
 2. Read the question carefully.
 3. Select one of the four options.
-4. Check the instant feedback.
-5. Click Next Question to continue.
-6. View your final score and percentage.
-7. Click Restart Quiz to play again.
+4. View the instant feedback.
+5. Click **Next Question** to continue.
+6. Complete all 20 questions.
+7. View your final score and percentage.
+8. Click **Restart Quiz** to try a new set of questions.
 
 ## 💻 How to Run Locally
 
